@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+
+    <!-- Link to Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <!-- Hero Website -->
+    <header>
+        <h1 class="text-4xl font-bold">Todo List</h1>
+    </header>
+    <!-- Main Content, Todo List Form, List ToDo -->
+    <main>
+        <form">
+            <input type="text" id="task-input" placeholder="Add a new task" class="border p-2 rounded">
+            <input type="date" id="due-date-input" class="border p-2 rounded">
+            <button type="submit" onclick="validateForm();" class="bg-blue-500 text-white p-[8px] rounded">Add</button>
+        </form>
+        <section>
+            <button class="bg-green-500 text-white p-2 rounded">Filter</button>
+            <button onclick="deleteAll()" class="bg-red-500 text-white p-2 rounded">Dellet All</button>
+        </section>
+        <header>
+            <h2 class="text-2xl font-semibold">Tasks</h2>
+        </header>
+            <ul class="mt-4" id="task-list">
+                <li class="border-b py-2">Task 1</li>
+                <li class="border-b py-2">Task 2</li>
+                <li class="border-b py-2">Task 3</li>
+            </ul>
+            </section>
+    </main>
+
+    <footer>
+        <span>&copy; 2025 Dimas Gilang Rhomadhon, All Rights Reseved</span>
+    </footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
